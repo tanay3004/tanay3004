@@ -13,6 +13,9 @@
 
 <p align="center"><img src="assets/marquee.svg" alt="Microsoft Fabric, Power BI, SQL, Python, PySpark, Delta Lake, Databricks, Snowflake, dbt, Airflow, ETL/ELT, data modeling" width="100%" /></p>
 
+
+<p align="center"><a href="https://tanay3004.github.io"><img src="assets/walker.svg" alt="Tanay walking — click to open the guided tour" width="100%" /></a></p>
+
 ## Hi, I'm Tanay. 👋
 
 I build data pipelines and reporting that people can trust — the work that sits between raw operational data and **decisions that can't be wrong**. Recent work: **Microsoft Fabric, Power BI, SQL and Python** — migrating enterprise warehouses, designing large fact pipelines, and putting validation in from the start.
