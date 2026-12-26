@@ -44,7 +44,7 @@ I build data pipelines and reporting that people can trust — the work that sit
 </details>
 
 <details>
-<summary><b>🧵 &nbsp;Data Engineer — UniFirst Corporation</b> &nbsp;·&nbsp; Boston, MA &nbsp;·&nbsp; Jan – Sep 2026</summary>
+<summary><b>🧵 &nbsp;Data Engineer — UniFirst Corporation</b> &nbsp;·&nbsp; Jan – Sep 2026</summary>
 <br>
 
 **Flow:** SQL Server / SSIS + AS/400 + Oracle ERP → Microsoft Fabric Lakehouse → semantic models → Power BI
