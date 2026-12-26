@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Tanay Malviya, Data Engineer">
+  <rect width="1200" height="340" fill="#FAF5EC"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#6F4E37"/>
+  <circle cx="1040" cy="70" r="150" fill="#F1E4D3"/>
+  <circle cx="1120" cy="300" r="110" fill="#E9D8C3"/>
+  <text x="70" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="6" fill="#6F4E37">DATA ENGINEERING · ANALYTICS</text>
+  <text x="66" y="178" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold" fill="#171310">Tanay Malviya</text>
+  <text x="70" y="232" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-style="italic" fill="#6F4E37">Data Engineer for decisions that can’t be wrong.</text>
+  <text x="70" y="288" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#3B2A20">Microsoft Fabric · Power BI · SQL · Python · ETL/ELT</text>
+  <rect x="70" y="306" width="180" height="5" fill="#B08968"/>
+</svg>
