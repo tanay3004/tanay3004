@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="250" viewBox="0 0 580 250">
+<style>.ring{animation:spin 14s linear infinite;transform-origin:505px 58px}@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}</style>
+<rect width="580" height="250" rx="26" fill="#2E211A"/>
+<circle cx="520" cy="30" r="120" fill="#6F4E37" opacity=".45"/>
+<circle class="ring" cx="505" cy="58" r="34" fill="none" stroke="#B08968" stroke-width="3" stroke-dasharray="8 10"/>
+<circle class="pulse" cx="505" cy="58" r="9" fill="#FAF5EC"/>
+<text x="38" y="58" font-family="Arial" font-size="20" letter-spacing="5" fill="#B08968">PORTFOLIO · CLICK TO OPEN ↗</text>
+<text x="36" y="128" font-family="Georgia,serif" font-size="52" font-weight="bold" fill="#FAF5EC">tanay3004.github.io</text>
+<text x="38" y="172" font-family="Arial" font-size="25" fill="#E9D8C3">The full interactive story</text>
+<rect x="38" y="196" width="300" height="34" rx="17" fill="#6F4E37"/>
+<text x="58" y="220" font-family="Arial" font-size="19" fill="#FAF5EC">Fabric · Power BI · SQL</text></svg>

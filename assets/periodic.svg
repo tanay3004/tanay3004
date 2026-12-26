@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<rect width="1200" height="420" rx="28" fill="#F1E4D3"/>
+<text x="600" y="50" text-anchor="middle" font-family="Arial" font-size="25" letter-spacing="6" fill="#6F4E37">THE PERIODIC TABLE OF MY STACK</text>
+<g><rect x="30" y="78" width="128" height="140" rx="18" fill="#2E211A" stroke="#6F4E37" stroke-width="2"/>
+<text x="46" y="112" font-family="Arial" font-size="18" fill="#B08968">01</text>
+<text x="94" y="164" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#FAF5EC">Fb</text>
+<text x="94" y="198" text-anchor="middle" font-family="Arial" font-size="18" fill="#E9D8C3">Fabric</text></g><g><rect x="173" y="78" width="128" height="140" rx="18" fill="#2E211A" stroke="#6F4E37" stroke-width="2"/>
+<text x="189" y="112" font-family="Arial" font-size="18" fill="#B08968">02</text>
+<text x="237" y="164" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#FAF5EC">Pb</text>
+<text x="237" y="198" text-anchor="middle" font-family="Arial" font-size="18" fill="#E9D8C3">Power BI</text></g><g><rect x="316" y="78" width="128" height="140" rx="18" fill="#2E211A" stroke="#6F4E37" stroke-width="2"/>
+<text x="332" y="112" font-family="Arial" font-size="18" fill="#B08968">03</text>
+<text x="380" y="164" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#FAF5EC">Sq</text>
+<text x="380" y="198" text-anchor="middle" font-family="Arial" font-size="18" fill="#E9D8C3">SQL</text></g><g><rect x="459" y="78" width="128" height="140" rx="18" fill="#2E211A" stroke="#6F4E37" stroke-width="2"/>
+<text x="475" y="112" font-family="Arial" font-size="18" fill="#B08968">04</text>
+<text x="523" y="164" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#FAF5EC">Py</text>
+<text x="523" y="198" text-anchor="middle" font-family="Arial" font-size="18" fill="#E9D8C3">Python</text></g><g><rect x="602" y="78" width="128" height="140" rx="18" fill="#FAF5EC" stroke="#6F4E37" stroke-width="2"/>
+<text x="618" y="112" font-family="Arial" font-size="18" fill="#B08968">05</text>
+<text x="666" y="164" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#171310">Sp</text>
+<text x="666" y="198" text-anchor="middle" font-family="Arial" font-size="18" fill="#6F4E37">Spark</text></g><g><rect x="745" y="78" width="128" height="140" rx="18" fill="#FAF5EC" stroke="#6F4E37" stroke-width="2"/>
+<text x="761" y="112" font-family="Arial" font-size="18" fill="#B08968">06</text>
+<text x="809" y="164" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#171310">Dl</text>
+<text x="809" y="198" text-anchor="middle" font-family="Arial" font-size="18" fill="#6F4E37">Delta</text></g><g><rect x="888" y="78" width="128" height="140" rx="18" fill="#FAF5EC" stroke="#6F4E37" stroke-width="2"/>
+<text x="904" y="112" font-family="Arial" font-size="18" fill="#B08968">07</text>
+<text x="952" y="164" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#171310">Db</text>
+<text x="952" y="198" text-anchor="middle" font-family="Arial" font-size="18" fill="#6F4E37">Databricks</text></g><g><rect x="1031" y="78" width="128" height="140" rx="18" fill="#FAF5EC" stroke="#6F4E37" stroke-width="2"/>
+<text x="1047" y="112" font-family="Arial" font-size="18" fill="#B08968">08</text>
+<text x="1095" y="164" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#171310">Sf</text>
+<text x="1095" y="198" text-anchor="middle" font-family="Arial" font-size="18" fill="#6F4E37">Snowflake</text></g><g><rect x="30" y="236" width="128" height="140" rx="18" fill="#FAF5EC" stroke="#6F4E37" stroke-width="2"/>
+<text x="46" y="270" font-family="Arial" font-size="18" fill="#B08968">09</text>
+<text x="94" y="322" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#171310">Dt</text>
+<text x="94" y="356" text-anchor="middle" font-family="Arial" font-size="18" fill="#6F4E37">dbt</text></g><g><rect x="173" y="236" width="128" height="140" rx="18" fill="#FAF5EC" stroke="#6F4E37" stroke-width="2"/>
+<text x="189" y="270" font-family="Arial" font-size="18" fill="#B08968">10</text>
+<text x="237" y="322" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#171310">Af</text>
+<text x="237" y="356" text-anchor="middle" font-family="Arial" font-size="18" fill="#6F4E37">Airflow</text></g><g><rect x="316" y="236" width="128" height="140" rx="18" fill="#FAF5EC" stroke="#6F4E37" stroke-width="2"/>
+<text x="332" y="270" font-family="Arial" font-size="18" fill="#B08968">11</text>
+<text x="380" y="322" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#171310">Et</text>
+<text x="380" y="356" text-anchor="middle" font-family="Arial" font-size="18" fill="#6F4E37">ETL</text></g><g><rect x="459" y="236" width="128" height="140" rx="18" fill="#FAF5EC" stroke="#6F4E37" stroke-width="2"/>
+<text x="475" y="270" font-family="Arial" font-size="18" fill="#B08968">12</text>
+<text x="523" y="322" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#171310">Dm</text>
+<text x="523" y="356" text-anchor="middle" font-family="Arial" font-size="18" fill="#6F4E37">Modeling</text></g><g><rect x="602" y="236" width="128" height="140" rx="18" fill="#FAF5EC" stroke="#6F4E37" stroke-width="2"/>
+<text x="618" y="270" font-family="Arial" font-size="18" fill="#B08968">13</text>
+<text x="666" y="322" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#171310">Dq</text>
+<text x="666" y="356" text-anchor="middle" font-family="Arial" font-size="18" fill="#6F4E37">Quality</text></g><g><rect x="745" y="236" width="128" height="140" rx="18" fill="#FAF5EC" stroke="#6F4E37" stroke-width="2"/>
+<text x="761" y="270" font-family="Arial" font-size="18" fill="#B08968">14</text>
+<text x="809" y="322" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#171310">Az</text>
+<text x="809" y="356" text-anchor="middle" font-family="Arial" font-size="18" fill="#6F4E37">Azure</text></g><g><rect x="888" y="236" width="128" height="140" rx="18" fill="#FAF5EC" stroke="#6F4E37" stroke-width="2"/>
+<text x="904" y="270" font-family="Arial" font-size="18" fill="#B08968">15</text>
+<text x="952" y="322" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#171310">Gt</text>
+<text x="952" y="356" text-anchor="middle" font-family="Arial" font-size="18" fill="#6F4E37">Git CI/CD</text></g><g><rect x="1031" y="236" width="128" height="140" rx="18" fill="#FAF5EC" stroke="#6F4E37" stroke-width="2"/>
+<text x="1047" y="270" font-family="Arial" font-size="18" fill="#B08968">16</text>
+<text x="1095" y="322" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#171310">Vx</text>
+<text x="1095" y="356" text-anchor="middle" font-family="Arial" font-size="18" fill="#6F4E37">Validation</text></g></svg>
