@@ -11,10 +11,10 @@
   <a href="mailto:tanaymalviya30@gmail.com"><img src="https://img.shields.io/badge/✉_EMAIL-say_hello-6F4E37?style=for-the-badge&labelColor=2E211A" alt="Email" /></a>
 </p>
 
-<p align="center"><img src="assets/marquee-v2.svg" alt="Microsoft Fabric, Power BI, SQL, Python, PySpark, Delta Lake, Databricks, Snowflake, dbt, Airflow, ETL/ELT, data modeling" width="100%" /></p>
+<p align="center"><img src="assets/marquee-v3.svg" alt="Microsoft Fabric, Power BI, SQL, Python, PySpark, Delta Lake, Databricks, Snowflake, dbt, Airflow, ETL/ELT, data modeling" width="100%" /></p>
 
 
-<p align="center"><a href="https://tanay3004.github.io"><img src="assets/walker-v2.svg" alt="Tanay walking — click to open the guided tour" width="100%" /></a></p>
+<p align="center"><a href="https://tanay3004.github.io"><img src="assets/talking-v3.svg" alt="Hi, I'm Tanay. I bring useful data out of piles of raw data. Click to open my portfolio." width="100%" /></a></p>
 
 ## Hi, I'm Tanay. 👋
 
@@ -31,7 +31,7 @@ I build data pipelines and reporting that people can trust — the work that sit
 ## ▼ Click to open my experience
 
 <details>
-<summary><b>🚚 &nbsp;Data and AI Engineer — DHL Express</b> &nbsp;·&nbsp; Remote, USA &nbsp;·&nbsp; Sep 2026 – Present</summary>
+<summary><b>🚚 &nbsp;Data and AI Engineer — DHL Express</b> &nbsp;·&nbsp; Sep 2026 – Present</summary>
 <br>
 
 **Flow:** Azure Data Lake → Databricks / Delta Lake + Document Intelligence → validation → 4 SQL datasets → Power BI
