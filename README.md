@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://tanay3004.github.io">
-    <img src="assets/hero.svg" alt="Tanay Malviya, Data Engineer for decisions that can't be wrong. Click to open the portfolio." width="100%" />
+    <img src="assets/hero-v2.svg" alt="Tanay Malviya, Data Engineer for decisions that can't be wrong. Click to open the portfolio." width="100%" />
   </a>
 </p>
 
@@ -24,14 +24,14 @@ I build data pipelines and reporting that people can trust, the work that sits b
 
 ## Proof, in numbers
 
-<p align="center"><a href="https://tanay3004.github.io"><img src="assets/proof.svg" alt="16B+ rows migrated, 3.77B row fact pipeline, 60% faster pipelines, 12 KPIs and 5 dashboards unblocked" width="100%" /></a></p>
+<p align="center"><a href="https://tanay3004.github.io"><img src="assets/proof-v2.svg" alt="16B+ rows through Microsoft Fabric, 3.77B row fact pipeline, 5 to 8 dimension pipelines built from scratch, 12 KPIs and 5 dashboards unblocked" width="100%" /></a></p>
 
-<p align="center"><img src="assets/flow-v2.svg" alt="Pipeline flow: sources, ingest, transform, model, serve, validation at every hop" width="100%" /></p>
+<p align="center"><img src="assets/flow-v2.svg" alt="Pipeline flow: sources, ingest, transform, model, serve, with validation built in" width="100%" /></p>
 
 ## ▼ Click to open my experience
 
 <details>
-<summary><b>🚚 &nbsp;Data and AI Engineer, DHL Express</b> &nbsp;·&nbsp; Sep 2026 to Present</summary>
+<summary><b>🚚 &nbsp;Data Engineer, DHL Express</b> &nbsp;·&nbsp; Sep 2026 to Present</summary>
 <br>
 
 **Flow:** Azure Data Lake → Databricks / Delta Lake + Document Intelligence → validation → 4 SQL datasets → Power BI
@@ -47,11 +47,11 @@ I build data pipelines and reporting that people can trust, the work that sits b
 <summary><b>🧵 &nbsp;Data Engineer, UniFirst Corporation</b> &nbsp;·&nbsp; Jan to Sep 2026</summary>
 <br>
 
-**Flow:** SQL Server / SSIS + AS/400 + Oracle ERP → Microsoft Fabric Lakehouse → semantic models → Power BI
+**Flow:** SQL Server / SSIS + AS/400 + Oracle ERP → Microsoft Fabric workspace → Raw, Bronze, Silver, Gold → Power BI
 
-- Migrated **16B+ rows across 50+ EDW tables** to Microsoft Fabric Lakehouse; personally delivered 5 to 8 dimension pipelines in Spark SQL, **60% faster**
-- **3.77B-row FactInvoiceLine** pipeline: incremental loads, watermarks, SCD Type 1/2, **~40% faster**
-- Mapped **12 Power BI KPIs** to Fabric dependencies, unblocked **5 dashboards**, caught a row-level security design gap before release
+- Contributed to migrating **16B+ rows across 50+ EDW tables** through Microsoft Fabric; personally built **5 to 8 dimension pipelines from scratch** in Spark SQL, with SCD Type 1/2 logic in Silver
+- Built the **3.77B-row FactInvoiceLine** pipeline from scratch: incremental watermark loads from AS/400 and Oracle ERP
+- Mapped **12 Power BI KPIs** to Fabric dependencies, unblocked **5 dashboards**, identified and flagged a row-level security design gap for remediation
 - Profiled **211 warehouse tables / 3.7 TB**; audited 7 SSIS packages, flagged 2 blocked loads before cutover
 - Git CI/CD for Fabric dev-to-test; documented OneLake entities; resolved 14 data issues
 
@@ -63,9 +63,9 @@ I build data pipelines and reporting that people can trust, the work that sits b
 
 **Flow:** Sources → Airflow + Docker ingestion → Databricks / Delta → Redshift → reporting
 
-- Databricks / PySpark / Spark SQL optimization: **55% faster** processing, **35% better** data consistency
+- Databricks / PySpark / Spark SQL optimization: **55% faster** processing
 - Airflow ingestion of **5M+ records/day** into Redshift; deployment from two days to hours; **40% less** manual effort
-- AWS IAM / S3 encryption protecting **50 TB+** of client data
+- Configured AWS IAM and S3 encryption for client data
 - **Ace Award for Excellence**
 
 </details>
@@ -116,7 +116,7 @@ I build data pipelines and reporting that people can trust, the work that sits b
 <summary><b>❓ &nbsp;Click: what am I looking for next?</b></summary>
 <br>
 
-A data engineering role where accuracy actually matters: reliable pipelines, clean semantic models, and reporting business teams trust. Deepening my Microsoft cloud stack: **Fabric, Power BI semantic models, Azure Data Factory**, and validation-first pipeline design.
+A data engineering role where accuracy actually matters: reliable pipelines and reporting business teams trust. Deepening my Microsoft cloud stack: **Fabric, Power BI, Azure Data Factory**, and validation-first pipeline design.
 
 </details>
 
@@ -124,10 +124,10 @@ A data engineering role where accuracy actually matters: reliable pipelines, cle
 <summary><b>❓ &nbsp;Click: how do I work?</b></summary>
 <br>
 
-- **Validation first**: checks at every hop, not after something breaks
+- **Validation first**: checks built into the pipeline, not added after something breaks
 - **Numbers over adjectives**: every claim above has a metric behind it
 - **Document as I go**: OneLake entities, dependency maps, onboarding notes
-- **Catch it before cutover**: blocked loads and RLS gaps found in audit, not in production
+- **Catch it in audit**: blocked loads and an RLS design gap flagged for the team
 
 </details>
 

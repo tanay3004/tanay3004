@@ -22,7 +22,7 @@
 </g>
 <g font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="bold" fill="#2E211A">
 <text class="word" x="70" y="372">Microsoft Fabric pipelines</text>
-<text class="word w2" x="70" y="372">Power BI semantic models</text>
+<text class="word w2" x="70" y="372">Power BI reporting</text>
 <text class="word w3" x="70" y="372">SQL that performs at scale</text>
 <text class="word w4" x="70" y="372">Python ETL / ELT automation</text>
 </g>

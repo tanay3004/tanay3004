@@ -2,18 +2,18 @@
 <style>.bar{transform-origin:left;animation:grow 2.2s ease both infinite alternate}@keyframes grow{from{transform:scaleX(.25)}to{transform:scaleX(1)}}</style>
 <rect width="1200" height="300" rx="28" fill="#F1E4D3"/><g><rect x="30" y="30" width="262" height="230" rx="24" fill="#FAF5EC" stroke="#E9D8C3" stroke-width="2"/>
 <text x="58" y="112" font-family="Georgia,serif" font-size="58" font-weight="bold" fill="#171310">16B+</text>
-<text x="58" y="150" font-family="Arial" font-size="24" font-weight="bold" fill="#6F4E37">rows migrated</text>
-<text x="58" y="184" font-family="Arial" font-size="19" fill="#2E211A">50+ EDW tables · Fabric</text>
+<text x="58" y="150" font-family="Arial" font-size="24" font-weight="bold" fill="#6F4E37">rows in Fabric</text>
+<text x="58" y="184" font-family="Arial" font-size="19" fill="#2E211A">50+ tables migrated</text>
 <rect x="58" y="210" width="206" height="12" rx="6" fill="#E9D8C3"/>
 <rect class="bar" x="58" y="210" width="189" height="12" rx="6" fill="#6F4E37" style="animation-delay:0.0s"/></g><g><rect x="322" y="30" width="262" height="230" rx="24" fill="#FAF5EC" stroke="#E9D8C3" stroke-width="2"/>
 <text x="350" y="112" font-family="Georgia,serif" font-size="58" font-weight="bold" fill="#171310">3.77B</text>
 <text x="350" y="150" font-family="Arial" font-size="24" font-weight="bold" fill="#6F4E37">row fact pipeline</text>
-<text x="350" y="184" font-family="Arial" font-size="19" fill="#2E211A">FactInvoiceLine · SCD 1/2</text>
+<text x="350" y="184" font-family="Arial" font-size="19" fill="#2E211A">FactInvoiceLine</text>
 <rect x="350" y="210" width="206" height="12" rx="6" fill="#E9D8C3"/>
 <rect class="bar" x="350" y="210" width="173" height="12" rx="6" fill="#6F4E37" style="animation-delay:0.35s"/></g><g><rect x="614" y="30" width="262" height="230" rx="24" fill="#FAF5EC" stroke="#E9D8C3" stroke-width="2"/>
-<text x="642" y="112" font-family="Georgia,serif" font-size="58" font-weight="bold" fill="#171310">60%</text>
-<text x="642" y="150" font-family="Arial" font-size="24" font-weight="bold" fill="#6F4E37">faster pipelines</text>
-<text x="642" y="184" font-family="Arial" font-size="19" fill="#2E211A">migration runtime cut</text>
+<text x="642" y="112" font-family="Georgia,serif" font-size="52" font-weight="bold" fill="#171310">5 to 8</text>
+<text x="642" y="150" font-family="Arial" font-size="24" font-weight="bold" fill="#6F4E37">dimensions built</text>
+<text x="642" y="184" font-family="Arial" font-size="19" fill="#2E211A">from scratch, Spark SQL</text>
 <rect x="642" y="210" width="206" height="12" rx="6" fill="#E9D8C3"/>
 <rect class="bar" x="642" y="210" width="123" height="12" rx="6" fill="#6F4E37" style="animation-delay:0.7s"/></g><g><rect x="906" y="30" width="262" height="230" rx="24" fill="#FAF5EC" stroke="#E9D8C3" stroke-width="2"/>
 <text x="934" y="112" font-family="Georgia,serif" font-size="58" font-weight="bold" fill="#171310">12 · 5</text>
