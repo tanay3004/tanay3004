@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+<style>.wave{animation:wave 8s ease-in-out infinite alternate}@keyframes wave{from{transform:translateX(-30px)}to{transform:translateX(30px)}}</style>
+<rect width="1200" height="240" rx="28" fill="#2E211A"/>
+<path class="wave" d="M-40 190 C180 120 320 240 560 175 C800 110 950 235 1240 160 L1240 240 L-40 240 Z" fill="#6F4E37" opacity=".65"/>
+<text x="600" y="92" text-anchor="middle" font-family="Georgia,serif" font-size="48" font-style="italic" fill="#FAF5EC">Turning complex data into systems people can trust.</text>
+<text x="600" y="145" text-anchor="middle" font-family="Arial" font-size="24" letter-spacing="4" fill="#B08968">CLICK TO SAY HELLO</text></svg>
